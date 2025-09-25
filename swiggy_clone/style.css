@@ -1,0 +1,79 @@
+.loction{
+    height: 40px;
+    width: 40px;
+    background-color: blue;
+    border-radius: 20%;
+    margin: 20px 0px 0px 70px;
+}
+.icon{
+    margin: 40px 0px 0px 10px;
+    align-content: center;
+    justify-content: center;
+    padding-top: 7px;
+    
+}
+.write{
+    margin-left: 130px;
+    margin-top: -30px;
+    font-size: medium;
+    color: rgb(138, 69, 69);
+}
+.write1{
+    margin-left: 130px;
+    margin-top: -30px;
+    font-size: medium;
+    color: blueviolet;
+}
+.profile{
+    height: 35px;
+    width: 35px;
+    background-color: gray;
+    margin-left: 1000px;
+    margin-top: -10px;
+    border-radius: 100%;   
+}
+svg{
+    margin-left: 5.5px;
+    margin-top: 4px;
+}
+.search{
+    height: 40px;
+    width: 950px;
+    border: 1px solid black;
+    margin-left: 80px ;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+.search span{
+    margin-left: 10px;
+    margin-top: 10px;
+    display: flex;
+    justify-content: start;
+    align-content: center;
+    font-size: larger;
+    color: gray;
+}
+.img1{
+    height: 300px;
+    width: 1000px;
+    margin-top: 20px;
+    margin-left: 60px;
+}
+._1WDPG{
+    display: flex;
+    margin-left: 50px;
+}
+.product{
+    height: 120px;
+    width: 90px;
+    border: 1px solid black;
+    margin-left: 10px;
+    margin-top: 6px;
+    display: flex;
+    flex-direction: column;
+    display: inline-block;
+    border-radius: 2px;
+}
+#pro{
+    margin-left: 40px;
+}
